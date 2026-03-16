@@ -1,0 +1,8 @@
+{
+    "signatures": [
+        {"id": 1, "pattern": "google", "severity": "Low", "msg": "Google Service Access"},
+        {"id": 2, "pattern": "GET /", "severity": "Medium", "msg": "HTTP Web Request"},
+        {"id": 3, "pattern": "facebook", "severity": "Low", "msg": "Social Media Activity"},
+        {"id": 4, "pattern": "password", "severity": "High", "msg": "SENSITIVE DATA IN CLEAR TEXT!"}
+    ]
+}
