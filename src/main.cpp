@@ -3,7 +3,7 @@
 #include <iostream>
 
 int main() {
-    // 1. Signatures load karein
+    
     SignatureMatcher::loadSignatures("rules/signatures.json");
 
     CaptureEngine engine;
@@ -15,7 +15,7 @@ int main() {
 
     if (engine.selectDevice(choice)) {
         std::cout << "Monitoring traffic..." << std::endl;
-        engine.startSniffing(500); // Jyada packets tak monitor karein
+        engine.startSniffing(500); 
     }
 
     return 0;

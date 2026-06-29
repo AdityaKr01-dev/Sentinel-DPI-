@@ -1,0 +1,13 @@
+# Build output
+bin/
+*.exe
+
+# Npcap SDK
+npcap/
+
+# VS Code
+.vscode/settings.json
+
+# Windows
+Thumbs.db
+Desktop.ini

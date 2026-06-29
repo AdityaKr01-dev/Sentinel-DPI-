@@ -2,6 +2,7 @@
 #include <iostream>
 #include <fstream>
 #include <algorithm>
+#include <CaptureEngine.hpp>
 
 std::vector<Rule> SignatureMatcher::rules;
 
@@ -37,6 +38,7 @@ bool SignatureMatcher::checkPayload(const u_char* payload, int len) {
     bool found = false;
     for (const auto& rule : rules) {
         if (data.find(rule.pattern) != std::string::npos) {
+            CaptureEngine::securityAlerts++;
             std::cout << "   >>> [ALERT] " << rule.msg << " (Pattern: " << rule.pattern << ")" << std::endl;
             found = true;
         }
